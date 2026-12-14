@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spend Smart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>SPEND SMART</h1>
+    <p>Track your expenses. Plan your future.</p>
+
+    <main class="dashboard-layout">
+
+        <!-- Left Illustration -->
+        <div class="left-illustration">
+    <div class="wallet-icon">
+        <div class="wallet-top"></div>
+        <div class="wallet-body">
+            <div class="wallet-button"></div>
+        </div>
+        <div class="wallet-glow">₹</div>
+    </div>
+   
+</div>
+
+        <!-- Expense Form -->
+        <div class="form-section">
+
+            <h2>Add New Expense</h2>
+
+            <form id="expenseForm">
+
+                <label>Expense Name:</label>
+                <input type="text" id="expenseName"
+                       placeholder="e.g. Food" required>
+
+                <label>Amount:</label>
+                <input type="number" id="expenseAmount"
+                       placeholder="Enter amount"
+                       min="0.01" step="0.01" required>
+
+                <label>Category:</label>
+                <select id="expenseCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Education">Education</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+
+            </form>
+
+        </div>
+
+        <!-- Right Illustration -->
+        <div class="right-illustration">
+            <div class="chart-bars">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+          
+        </div>
+
+    </main>
+
+    <!-- Category Summary -->
+    <h2>Category-wise Summary</h2>
+    <div id="categorySummary"></div>
+
+    <!-- Expenses -->
+    <h2>Your Expenses</h2>
+    <h3>Total: ₹<span id="totalAmount">0</span></h3>
+
+    <ul id="expenseList"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
